@@ -1,0 +1,9 @@
+.venv/
+build/
+*.egg-info/
+*.so
+*.cc.o
+CMakeFiles/
+cmake_install.cmake
+Makefile/
+*.cmake

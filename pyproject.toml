@@ -1,0 +1,15 @@
+[project]
+name = "feed-bug"
+version = "0.1.0"
+description = "Minimal reproducer for DALI feed_input crash on CPU pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "nvidia-dali-cuda130>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["setuptools>=64", "cmake>=3.25"]
+
+[build-system]
+requires = ["setuptools>=64", "wheel", "cmake>=3.25", "nvidia-dali-cuda130>=2.1"]
+build-backend = "setuptools.build_meta"

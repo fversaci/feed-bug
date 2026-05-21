@@ -1,0 +1,1 @@
+# Empty __init__.py - the operator is loaded via load_library()
